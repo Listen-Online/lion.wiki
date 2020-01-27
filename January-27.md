@@ -7,7 +7,9 @@
 * setup graphql servers
 * explain general architecture of lion
 * git workflow
-    * fads
+    * board
+    * branching
+    * 
 
 
 ## Check In
