@@ -7,13 +7,14 @@
 * setup graphql servers
 * explain general architecture of lion
 * git workflow
-    * board
+    * issues for tracking bugs
     * branching
-    * 
+        * one dev branch, each of us will have own branch
 
 
 ## Check In
 
-## Takeaways
-
 ## Questions
+
+## Next steps
+
