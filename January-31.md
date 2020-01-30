@@ -14,12 +14,14 @@ If the json for the Swagger has ambiguous or malformed data then will be invalid
     * e.g. an empty "items" field (items : {}), doesn't know how to translate to valid GraphQL schema
     * the response data isn't well-formed( has definition to a data type that doens't exist)
 
-The only fix for these issues is to fix the json file by hand so it can be converted to valid GraphQL schema -> extra development time
-
-
-
-## Check In
+The only fix for these issues is to fix the json file by hand so it can be converted to valid GraphQL schema so extra development time. However, the library does a good job overall of converting to GraphQL schema.
+**Note:** We also need to consider that the front-end component for displaying the tree expects the GraphQL schema json to be in a particular format. It won't propertly if the format is wrong (i.e. some nodes may become unexpandable when they be able to expand). 
 
 ## Questions
 
 ## Next steps
+I think hybrid approach is the best (i.e. try to automatically generate as many schemas as possible while manually writing GraphQL schemas if not possible). If the data source already, uses GraphQL as its API, then that saves work. Most of the time, however, REST APIs are used with non-machine readable documentation (worst case). 
+
+One way to automate adding data sources is to dynamically start GraphQL servers instead of manually specifying server url and going into folder and running npm start.
+
+
