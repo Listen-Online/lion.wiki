@@ -22,6 +22,8 @@ The only fix for these issues is to fix the json file by hand so it can be conve
 ## Next steps
 I think hybrid approach is the best (i.e. try to automatically generate as many schemas as possible while manually writing GraphQL schemas if not possible). If the data source already, uses GraphQL as its API, then that saves work. Most of the time, however, REST APIs are used with non-machine readable documentation (worst case). 
 
+Still unsure whether using the Swagger to GraphQL library will save time overall. If Swagger documenation is not written well, then there will be many issues with the GraphQL schema that will need to be handled. This might take too much time compared to writing GraphQL schemas by hand. Further testing and evaulation needs to be done.
+
 One way to automate adding data sources is to dynamically start GraphQL servers instead of manually specifying server url and going into folder and running npm start.
 
 
