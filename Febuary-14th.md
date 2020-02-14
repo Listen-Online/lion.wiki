@@ -6,4 +6,9 @@ In graphQL, it would be user at top level, then followers and following would be
 
 Convert flat structure to more heierachal structure?
 
+Two trasnlation files -- twitter (search about users/search about tweets)
+  -- minimize as much as possible (automate process as much as possible)
+
+
+
 
