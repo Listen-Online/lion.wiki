@@ -6,3 +6,10 @@
 
 ### Thoughts
 * Perhaps we can refactor graphql server code so that instead of having a graphql server for each data srouce, we have one graphql server that serves the requested schema from the client. This graphql server would contain the json file and translation files for each data source and the schema would be generated from those two files.
+
+### Moving forward
+* add functionality for deleeting a link
+* improve preview graph (show link more clearly and add text over link to show what parameter is being passed)
+* imporve UI
+* add way to change response schema
+* add way to change query description
