@@ -1,0 +1,1 @@
+* Do we want all fields to show in checkbox tree from swagger
