@@ -1,0 +1,1 @@
+-- graphql voyager doesn't show parameters for each endpoint, only shows the return object
