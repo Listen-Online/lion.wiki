@@ -10,3 +10,6 @@ Next steps:
 * show responses
 * ability to toggle endpoints being shown in voyager, also ability to reset the view
 * read more about deployment (Dustyn should hopefully be able to respond soon)
+
+Questions:
+* Should we keep existing graphql servers or completely change using the tool?
