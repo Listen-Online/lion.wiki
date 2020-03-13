@@ -1,3 +1,7 @@
+Blockers:
+* request entity is too large for certain json payloads (need to change express settings)
+* context menu state and event handling
+
 Next steps:
 * add linking
 * build out context menu
